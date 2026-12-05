@@ -6,6 +6,6 @@ import { viteSingleFile } from 'vite-plugin-singlefile'
 // so it can be opened offline or dropped on a shared drive / VDI.
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
-  base: "FSM-Visualiser",
+  base: "/FSM-Visualiser/",
   build: { target: 'es2019', chunkSizeWarningLimit: 2000 },
 })
